@@ -1,0 +1,8 @@
+{
+  "name": "right-helper",
+  "owner": { "name": "Amir Fish", "url": "https://github.com/amirfish1" },
+  "description": "Claude Code helpers on the right model and cache.",
+  "plugins": [
+    { "name": "right-helper", "source": "./", "description": "Ready-made helpers that start on the right model, with a 1-hour cache only for the ones that build." }
+  ]
+}

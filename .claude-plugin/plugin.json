@@ -1,0 +1,9 @@
+{
+  "name": "right-helper",
+  "version": "0.1.0",
+  "description": "Ready-made Claude Code helpers that start on the right model, with a 1-hour cache only for the ones that build.",
+  "author": { "name": "Amir Fish", "url": "https://github.com/amirfish1" },
+  "repository": "https://github.com/amirfish1/right-helper",
+  "license": "MIT",
+  "keywords": ["subagents", "cost", "tokens", "cache", "model"]
+}
